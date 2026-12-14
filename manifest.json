@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 3,
+  "name": "Codeforces Tag Hider",
+  "version": "1.0.0",
+  "description": "Hide Codeforces problem tags by default while solving problems.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://codeforces.com/problemset/problem/*",
+        "https://codeforces.com/contest/*/problem/*"
+      ],
+      "js": ["src/content.js"],
+      "css": ["src/style.css"]
+    }
+  ]
+}

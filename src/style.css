@@ -1,0 +1,28 @@
+
+/* Hide actual tag content */
+.cth-blurred > div:not(.caption) {
+    height: 52px !important;
+    box-sizing: border-box;
+    padding: 0 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Completely conceal original tags */
+.cth-blurred > div:not(.caption) > * {
+    visibility: hidden !important;
+}
+
+/* Display a generic blurred placeholder */
+.cth-blurred > div:not(.caption)::after {
+    content: "";
+    position: absolute;
+    top: 17px;
+    left: 14px;
+    width: 110px;
+    height: 16px;
+    border-radius: 10px;
+    background: #999;
+    filter: blur(7px);
+    pointer-events: none;
+}
